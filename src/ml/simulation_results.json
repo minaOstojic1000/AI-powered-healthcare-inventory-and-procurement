@@ -1,0 +1,1850 @@
+[
+  {
+    "strategy": "TRADITIONAL",
+    "stockout_days": 1,
+    "total_demand": 1293.0,
+    "unmet_demand": 12.0,
+    "fill_rate": 99.07,
+    "expired_stock": 28.0,
+    "average_inventory": 75.17,
+    "total_ordered": 1346,
+    "total_received": 1189,
+    "pending_quantity": 157,
+    "number_of_orders": 9,
+    "final_stock": 25.0,
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "actual_demand": 17.0,
+        "remaining_stock": 128.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "actual_demand": 17.0,
+        "remaining_stock": 83.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 28.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-12",
+        "actual_demand": 24.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 10,
+        "ordered": 145,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "actual_demand": 26.0,
+        "remaining_stock": 33.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "actual_demand": 21.0,
+        "remaining_stock": 12.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 135.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 145,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-16",
+        "actual_demand": 17.0,
+        "remaining_stock": 118.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-17",
+        "actual_demand": 14.0,
+        "remaining_stock": 104.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "actual_demand": 18.0,
+        "remaining_stock": 86.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-19",
+        "actual_demand": 20.0,
+        "remaining_stock": 66.0,
+        "safety_stock": 10,
+        "ordered": 142,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "actual_demand": 22.0,
+        "remaining_stock": 44.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-21",
+        "actual_demand": 22.0,
+        "remaining_stock": 22.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "actual_demand": 17.0,
+        "remaining_stock": 147.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 142,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "actual_demand": 17.0,
+        "remaining_stock": 130.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "actual_demand": 18.0,
+        "remaining_stock": 112.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-25",
+        "actual_demand": 18.0,
+        "remaining_stock": 94.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "actual_demand": 20.0,
+        "remaining_stock": 74.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-27",
+        "actual_demand": 23.0,
+        "remaining_stock": 51.0,
+        "safety_stock": 10,
+        "ordered": 154,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "actual_demand": 23.0,
+        "remaining_stock": 28.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-29",
+        "actual_demand": 17.0,
+        "remaining_stock": 11.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-30",
+        "actual_demand": 22.0,
+        "remaining_stock": 143.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 154,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "actual_demand": 23.0,
+        "remaining_stock": 120.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-01",
+        "actual_demand": 27.0,
+        "remaining_stock": 93.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-02",
+        "actual_demand": 27.0,
+        "remaining_stock": 66.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-03",
+        "actual_demand": 28.0,
+        "remaining_stock": 38.0,
+        "safety_stock": 10,
+        "ordered": 162,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-04",
+        "actual_demand": 27.0,
+        "remaining_stock": 11.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-05",
+        "actual_demand": 23.0,
+        "remaining_stock": 0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 12.0
+      },
+      {
+        "date": "2027-01-06",
+        "actual_demand": 23.0,
+        "remaining_stock": 139.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 162,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-07",
+        "actual_demand": 23.0,
+        "remaining_stock": 116.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-08",
+        "actual_demand": 29.0,
+        "remaining_stock": 87.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-09",
+        "actual_demand": 28.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 10,
+        "ordered": 141,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-10",
+        "actual_demand": 30.0,
+        "remaining_stock": 29.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-11",
+        "actual_demand": 28.0,
+        "remaining_stock": 1.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-12",
+        "actual_demand": 23.0,
+        "remaining_stock": 119.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 141,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-13",
+        "actual_demand": 21.0,
+        "remaining_stock": 98.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-14",
+        "actual_demand": 17.0,
+        "remaining_stock": 81.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 10,
+        "ordered": 147,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-16",
+        "actual_demand": 22.0,
+        "remaining_stock": 37.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-17",
+        "actual_demand": 22.0,
+        "remaining_stock": 15.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-18",
+        "actual_demand": 16.0,
+        "remaining_stock": 146.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 147,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-19",
+        "actual_demand": 18.0,
+        "remaining_stock": 128.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-20",
+        "actual_demand": 18.0,
+        "remaining_stock": 110.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-21",
+        "actual_demand": 19.0,
+        "remaining_stock": 91.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-22",
+        "actual_demand": 21.0,
+        "remaining_stock": 70.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-23",
+        "actual_demand": 22.0,
+        "remaining_stock": 48.0,
+        "safety_stock": 10,
+        "ordered": 158,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-24",
+        "actual_demand": 23.0,
+        "remaining_stock": 25.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-25",
+        "actual_demand": 24.0,
+        "remaining_stock": 1.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-26",
+        "actual_demand": 19.0,
+        "remaining_stock": 140.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 158,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-27",
+        "actual_demand": 13.0,
+        "remaining_stock": 127.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-28",
+        "actual_demand": 20.0,
+        "remaining_stock": 107.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-29",
+        "actual_demand": 19.0,
+        "remaining_stock": 88.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-30",
+        "actual_demand": 26.0,
+        "remaining_stock": 62.0,
+        "safety_stock": 10,
+        "ordered": 140,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-31",
+        "actual_demand": 27.0,
+        "remaining_stock": 35.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-01",
+        "actual_demand": 24.0,
+        "remaining_stock": 11.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-02",
+        "actual_demand": 21.0,
+        "remaining_stock": 130.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 140,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-03",
+        "actual_demand": 22.0,
+        "remaining_stock": 108.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-04",
+        "actual_demand": 16.0,
+        "remaining_stock": 92.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-05",
+        "actual_demand": 21.0,
+        "remaining_stock": 71.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-06",
+        "actual_demand": 24.0,
+        "remaining_stock": 47.0,
+        "safety_stock": 10,
+        "ordered": 157,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-07",
+        "actual_demand": 22.0,
+        "remaining_stock": 25.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      }
+    ]
+  },
+  {
+    "strategy": "CHRONOS",
+    "stockout_days": 0,
+    "total_demand": 1293.0,
+    "unmet_demand": 0.0,
+    "fill_rate": 100.0,
+    "expired_stock": 28.0,
+    "average_inventory": 85.08,
+    "total_ordered": 1371,
+    "total_received": 1221,
+    "pending_quantity": 150,
+    "number_of_orders": 10,
+    "final_stock": 45.0,
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "actual_demand": 17.0,
+        "remaining_stock": 128.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "actual_demand": 17.0,
+        "remaining_stock": 83.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 28.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-12",
+        "actual_demand": 24.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 10,
+        "ordered": 135,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "actual_demand": 26.0,
+        "remaining_stock": 33.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "actual_demand": 21.0,
+        "remaining_stock": 12.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 125.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 135,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-16",
+        "actual_demand": 17.0,
+        "remaining_stock": 108.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-17",
+        "actual_demand": 14.0,
+        "remaining_stock": 94.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "actual_demand": 18.0,
+        "remaining_stock": 76.0,
+        "safety_stock": 10,
+        "ordered": 126,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-19",
+        "actual_demand": 20.0,
+        "remaining_stock": 56.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "actual_demand": 22.0,
+        "remaining_stock": 34.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-21",
+        "actual_demand": 22.0,
+        "remaining_stock": 138.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 126,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "actual_demand": 17.0,
+        "remaining_stock": 121.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "actual_demand": 17.0,
+        "remaining_stock": 104.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "actual_demand": 18.0,
+        "remaining_stock": 86.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-25",
+        "actual_demand": 18.0,
+        "remaining_stock": 68.0,
+        "safety_stock": 10,
+        "ordered": 130,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "actual_demand": 20.0,
+        "remaining_stock": 48.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-27",
+        "actual_demand": 23.0,
+        "remaining_stock": 25.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "actual_demand": 23.0,
+        "remaining_stock": 132.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 130,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-29",
+        "actual_demand": 17.0,
+        "remaining_stock": 115.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-30",
+        "actual_demand": 22.0,
+        "remaining_stock": 93.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "actual_demand": 23.0,
+        "remaining_stock": 70.0,
+        "safety_stock": 10,
+        "ordered": 122,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-01",
+        "actual_demand": 27.0,
+        "remaining_stock": 43.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-02",
+        "actual_demand": 27.0,
+        "remaining_stock": 16.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-03",
+        "actual_demand": 28.0,
+        "remaining_stock": 110.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 122,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-04",
+        "actual_demand": 27.0,
+        "remaining_stock": 83.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-05",
+        "actual_demand": 23.0,
+        "remaining_stock": 60.0,
+        "safety_stock": 10,
+        "ordered": 127,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-06",
+        "actual_demand": 23.0,
+        "remaining_stock": 37.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-07",
+        "actual_demand": 23.0,
+        "remaining_stock": 14.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-08",
+        "actual_demand": 29.0,
+        "remaining_stock": 112.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 127,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-09",
+        "actual_demand": 28.0,
+        "remaining_stock": 84.0,
+        "safety_stock": 10,
+        "ordered": 150,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-10",
+        "actual_demand": 30.0,
+        "remaining_stock": 54.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-11",
+        "actual_demand": 28.0,
+        "remaining_stock": 26.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-12",
+        "actual_demand": 23.0,
+        "remaining_stock": 153.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 150,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-13",
+        "actual_demand": 21.0,
+        "remaining_stock": 132.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-14",
+        "actual_demand": 17.0,
+        "remaining_stock": 115.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 93.0,
+        "safety_stock": 10,
+        "ordered": 155,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-16",
+        "actual_demand": 22.0,
+        "remaining_stock": 71.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-17",
+        "actual_demand": 22.0,
+        "remaining_stock": 49.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-18",
+        "actual_demand": 16.0,
+        "remaining_stock": 188.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 155,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-19",
+        "actual_demand": 18.0,
+        "remaining_stock": 170.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-20",
+        "actual_demand": 18.0,
+        "remaining_stock": 152.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-21",
+        "actual_demand": 19.0,
+        "remaining_stock": 133.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-22",
+        "actual_demand": 21.0,
+        "remaining_stock": 112.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-23",
+        "actual_demand": 22.0,
+        "remaining_stock": 90.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-24",
+        "actual_demand": 23.0,
+        "remaining_stock": 67.0,
+        "safety_stock": 10,
+        "ordered": 145,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-25",
+        "actual_demand": 24.0,
+        "remaining_stock": 43.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-26",
+        "actual_demand": 19.0,
+        "remaining_stock": 24.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-27",
+        "actual_demand": 13.0,
+        "remaining_stock": 156.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 145,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-28",
+        "actual_demand": 20.0,
+        "remaining_stock": 136.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-29",
+        "actual_demand": 19.0,
+        "remaining_stock": 117.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-30",
+        "actual_demand": 26.0,
+        "remaining_stock": 91.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-31",
+        "actual_demand": 27.0,
+        "remaining_stock": 64.0,
+        "safety_stock": 10,
+        "ordered": 131,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-01",
+        "actual_demand": 24.0,
+        "remaining_stock": 40.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-02",
+        "actual_demand": 21.0,
+        "remaining_stock": 19.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-03",
+        "actual_demand": 22.0,
+        "remaining_stock": 128.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 131,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-04",
+        "actual_demand": 16.0,
+        "remaining_stock": 112.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-05",
+        "actual_demand": 21.0,
+        "remaining_stock": 91.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-06",
+        "actual_demand": 24.0,
+        "remaining_stock": 67.0,
+        "safety_stock": 10,
+        "ordered": 150,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-07",
+        "actual_demand": 22.0,
+        "remaining_stock": 45.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      }
+    ]
+  },
+  {
+    "strategy": "MEDISIGHT",
+    "stockout_days": 1,
+    "total_demand": 1293.0,
+    "unmet_demand": 6.0,
+    "fill_rate": 99.54,
+    "expired_stock": 28.0,
+    "average_inventory": 93.95,
+    "total_ordered": 1270,
+    "total_received": 1270,
+    "pending_quantity": 0,
+    "number_of_orders": 12,
+    "final_stock": 100.0,
+    "timeline": [
+      {
+        "date": "2026-12-10",
+        "actual_demand": 17.0,
+        "remaining_stock": 128.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "actual_demand": 17.0,
+        "remaining_stock": 83.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 28.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-12",
+        "actual_demand": 24.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 11,
+        "ordered": 139,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-13",
+        "actual_demand": 26.0,
+        "remaining_stock": 33.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "actual_demand": 21.0,
+        "remaining_stock": 12.0,
+        "safety_stock": 11,
+        "ordered": 40,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 129.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 139,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-16",
+        "actual_demand": 17.0,
+        "remaining_stock": 112.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-17",
+        "actual_demand": 14.0,
+        "remaining_stock": 138.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 40,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "actual_demand": 18.0,
+        "remaining_stock": 120.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-19",
+        "actual_demand": 20.0,
+        "remaining_stock": 100.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "actual_demand": 22.0,
+        "remaining_stock": 78.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-21",
+        "actual_demand": 22.0,
+        "remaining_stock": 56.0,
+        "safety_stock": 11,
+        "ordered": 139,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-22",
+        "actual_demand": 17.0,
+        "remaining_stock": 39.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-23",
+        "actual_demand": 17.0,
+        "remaining_stock": 22.0,
+        "safety_stock": 11,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-24",
+        "actual_demand": 18.0,
+        "remaining_stock": 143.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 139,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-25",
+        "actual_demand": 18.0,
+        "remaining_stock": 125.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "actual_demand": 20.0,
+        "remaining_stock": 105.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-27",
+        "actual_demand": 23.0,
+        "remaining_stock": 82.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-28",
+        "actual_demand": 23.0,
+        "remaining_stock": 59.0,
+        "safety_stock": 10,
+        "ordered": 129,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-29",
+        "actual_demand": 17.0,
+        "remaining_stock": 42.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-30",
+        "actual_demand": 22.0,
+        "remaining_stock": 20.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "actual_demand": 23.0,
+        "remaining_stock": 126.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 129,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-01",
+        "actual_demand": 27.0,
+        "remaining_stock": 99.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-02",
+        "actual_demand": 27.0,
+        "remaining_stock": 72.0,
+        "safety_stock": 10,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-03",
+        "actual_demand": 28.0,
+        "remaining_stock": 44.0,
+        "safety_stock": 10,
+        "ordered": 147,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-04",
+        "actual_demand": 27.0,
+        "remaining_stock": 17.0,
+        "safety_stock": 10,
+        "ordered": 23,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-05",
+        "actual_demand": 23.0,
+        "remaining_stock": 0,
+        "safety_stock": 10,
+        "ordered": 21,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 6.0
+      },
+      {
+        "date": "2027-01-06",
+        "actual_demand": 23.0,
+        "remaining_stock": 124.0,
+        "safety_stock": 10,
+        "ordered": 20,
+        "received": 147,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-07",
+        "actual_demand": 23.0,
+        "remaining_stock": 124.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 23,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-08",
+        "actual_demand": 29.0,
+        "remaining_stock": 116.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 21,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-09",
+        "actual_demand": 28.0,
+        "remaining_stock": 108.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 20,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-10",
+        "actual_demand": 30.0,
+        "remaining_stock": 78.0,
+        "safety_stock": 24,
+        "ordered": 166,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-11",
+        "actual_demand": 28.0,
+        "remaining_stock": 50.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-12",
+        "actual_demand": 23.0,
+        "remaining_stock": 27.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-13",
+        "actual_demand": 21.0,
+        "remaining_stock": 172.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 166,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-14",
+        "actual_demand": 17.0,
+        "remaining_stock": 155.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-15",
+        "actual_demand": 22.0,
+        "remaining_stock": 133.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-16",
+        "actual_demand": 22.0,
+        "remaining_stock": 111.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-17",
+        "actual_demand": 22.0,
+        "remaining_stock": 89.0,
+        "safety_stock": 24,
+        "ordered": 173,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-18",
+        "actual_demand": 16.0,
+        "remaining_stock": 73.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-19",
+        "actual_demand": 18.0,
+        "remaining_stock": 55.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-20",
+        "actual_demand": 18.0,
+        "remaining_stock": 210.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 173,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-21",
+        "actual_demand": 19.0,
+        "remaining_stock": 191.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-22",
+        "actual_demand": 21.0,
+        "remaining_stock": 170.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-23",
+        "actual_demand": 22.0,
+        "remaining_stock": 148.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-24",
+        "actual_demand": 23.0,
+        "remaining_stock": 125.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-25",
+        "actual_demand": 24.0,
+        "remaining_stock": 101.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-26",
+        "actual_demand": 19.0,
+        "remaining_stock": 82.0,
+        "safety_stock": 24,
+        "ordered": 138,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-27",
+        "actual_demand": 13.0,
+        "remaining_stock": 69.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-28",
+        "actual_demand": 20.0,
+        "remaining_stock": 49.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-29",
+        "actual_demand": 19.0,
+        "remaining_stock": 168.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 138,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-30",
+        "actual_demand": 26.0,
+        "remaining_stock": 142.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-01-31",
+        "actual_demand": 27.0,
+        "remaining_stock": 115.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-01",
+        "actual_demand": 24.0,
+        "remaining_stock": 91.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-02",
+        "actual_demand": 21.0,
+        "remaining_stock": 70.0,
+        "safety_stock": 24,
+        "ordered": 135,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-03",
+        "actual_demand": 22.0,
+        "remaining_stock": 48.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-04",
+        "actual_demand": 16.0,
+        "remaining_stock": 32.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-05",
+        "actual_demand": 21.0,
+        "remaining_stock": 146.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 135,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-06",
+        "actual_demand": 24.0,
+        "remaining_stock": 122.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      },
+      {
+        "date": "2027-02-07",
+        "actual_demand": 22.0,
+        "remaining_stock": 100.0,
+        "safety_stock": 24,
+        "ordered": 0,
+        "received": 0,
+        "expired": 0.0,
+        "unmet_demand": 0.0
+      }
+    ]
+  }
+]
